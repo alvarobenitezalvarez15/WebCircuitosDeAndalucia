@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicio | Circuitos de Andalucía</title>
+  <!-- Fuentes de Google: Barlow Condensed (títulos) y Barlow (texto) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Iconos (se usan con <use href="#nombre">) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-tiktok" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+    <symbol id="i-youtube" viewBox="0 0 24 24"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-buscar" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+    <symbol id="i-izq" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+    <symbol id="i-der" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+    <symbol id="i-abajo" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></symbol>
+    <symbol id="i-flecha" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+    <symbol id="i-ajustes" viewBox="0 0 24 24"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></symbol>
+  </svg>
+
+  <!-- HERO CON FOTO PRINCIPAL -->
+  <div class="hero hero-portada hero-inicio">
+    <header class="cabecera cabecera-inicio">
+      <a class="logo" href="index.html"><img src="img/logo.png" alt="Circuitos de Andalucía"></a>
+      <div class="barra-superior">
+        <ul class="redes">
+          <li><a href="#" aria-label="Instagram"><svg class="icono" aria-hidden="true"><use href="#i-instagram"/></svg></a></li>
+          <li><a href="#" aria-label="Facebook"><svg class="icono" aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+          <li><a href="#" aria-label="YouTube"><svg class="icono" aria-hidden="true"><use href="#i-youtube"/></svg></a></li>
+          <li><a href="#" aria-label="LinkedIn"><svg class="icono" aria-hidden="true"><use href="#i-linkedin"/></svg></a></li>
+        </ul>
+        <ul class="enlaces-legales">
+          <li><a href="#">Términos de uso</a></li>
+          <li><a href="#">Condiciones</a></li>
+        </ul>
+      </div>
+      <nav class="menu" aria-label="Menú principal">
+          <a href="index.html" class="activo" aria-current="page">INICIO</a>
+          <a href="circuitos.html">CIRCUITOS</a>
+          <a href="comparador.html">COMPARADOR</a>
+          <a href="eventos.html">EVENTOS</a>
+      </nav>
+    </header>
+    <button class="flecha flecha-izq" type="button" aria-label="Circuito anterior"><svg class="icono" aria-hidden="true"><use href="#i-izq"/></svg></button>
+    <button class="flecha flecha-der" type="button" aria-label="Circuito siguiente"><svg class="icono" aria-hidden="true"><use href="#i-der"/></svg></button>
+
+    <div class="contenedor hero-contenido">
+      <p class="hero-titulo">Circuito Ángel Nieto</p>
+      <p class="hero-subtitulo">¡4,423 km de emoción!</p>
+    </div>
+
+    <div class="puntos" aria-hidden="true">
+      <span class="punto activo"></span><span class="punto"></span><span class="punto"></span><span class="punto"></span><span class="punto"></span>
+    </div>
+  </div>
+
+  <main>
+    <section class="contenedor presentacion">
+      <div class="presentacion-texto">
+        <h1>Circuitos de <span>Andalucía</span></h1>
+        <p>Siente la adrenalina en los trazados más icónicos del sur de Europa. Desde el templo del motociclismo en Jerez hasta el exclusivo refugio de Ascari en Ronda. Telemetría, eventos y datos en tiempo real.</p>
+        <div class="botones">
+          <a class="boton boton-primario" href="circuitos.html">Explorar pistas <svg class="icono" aria-hidden="true"><use href="#i-abajo"/></svg></a>
+          <a class="boton boton-secundario" href="comparador.html">Trazados VS <svg class="icono" aria-hidden="true"><use href="#i-ajustes"/></svg></a>
+        </div>
+        <hr>
+        <ul class="estadisticas">
+          <li><strong>23.6 km</strong><span>Km trazado total</span></li>
+          <li><strong>6</strong><span>Circuitos de élite</span></li>
+          <li><strong>240+</strong><span>Track days / año</span></li>
+        </ul>
+      </div>
+
+      <article class="ficha">
+        <h2>Circuito Ángel Nieto</h2>
+        <img src="img/ficha-angel-nieto.jpg" alt="Trazado del Circuito de Jerez Ángel Nieto">
+        <dl>
+          <div><dt>Velocidad Máx (Recta Pedrosa)</dt><dd>298.5 KM/H</dd></div>
+          <div><dt>Exigencia de frenos (FIA T1)</dt><dd>ALTA (5.2 G)</dd></div>
+        </dl>
+      </article>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie-contenido">
+      <ul class="redes">
+        <li><a href="#" aria-label="Instagram"><svg class="icono" aria-hidden="true"><use href="#i-instagram"/></svg></a></li>
+        <li><a href="#" aria-label="Facebook"><svg class="icono" aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+        <li><a href="#" aria-label="YouTube"><svg class="icono" aria-hidden="true"><use href="#i-youtube"/></svg></a></li>
+        <li><a href="#" aria-label="LinkedIn"><svg class="icono" aria-hidden="true"><use href="#i-linkedin"/></svg></a></li>
+      </ul>
+      <ul class="enlaces-legales">
+        <li><a href="#">Política de Privacidad</a></li>
+        <li><a href="#">Términos de uso</a></li>
+        <li><a href="#">Condiciones</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

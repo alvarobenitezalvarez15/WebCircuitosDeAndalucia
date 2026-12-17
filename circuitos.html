@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Circuitos | Circuitos de Andalucía</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-tiktok" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+    <symbol id="i-youtube" viewBox="0 0 24 24"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-buscar" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+    <symbol id="i-izq" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+    <symbol id="i-der" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+    <symbol id="i-abajo" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></symbol>
+    <symbol id="i-flecha" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+    <symbol id="i-ajustes" viewBox="0 0 24 24"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></symbol>
+  </svg>
+
+  <div class="hero hero-pagina hero-circuitos">
+    <header class="cabecera">
+      <a class="logo" href="index.html"><img src="img/logo.png" alt="Circuitos de Andalucía"></a>
+      <nav class="menu" aria-label="Menú principal">
+          <a href="index.html">INICIO</a>
+          <a href="circuitos.html" class="activo" aria-current="page">CIRCUITOS</a>
+          <a href="comparador.html">COMPARADOR</a>
+          <a href="eventos.html">EVENTOS</a>
+      </nav>
+    </header>
+    <div class="contenedor hero-contenido">
+      <h1 class="titulo-pagina">Circuitos y trazados</h1>
+      <p class="subtitulo-pagina">Andalucía</p>
+      <p class="descripcion-pagina">Explora los trazados de Andalucía: ubicación, datos clave y todo lo necesario para tu próxima jornada.</p>
+    </div>
+  </div>
+
+  <main class="contenedor contenido-principal">
+    <section class="filtros" aria-label="Buscador y filtros">
+      <form class="buscador" role="search">
+        <svg class="icono" aria-hidden="true"><use href="#i-buscar"/></svg>
+        <label class="sr-only" for="buscar">Buscar circuito</label>
+        <input id="buscar" type="search" placeholder="Buscar circuito…">
+      </form>
+      <div class="chips">
+        <button class="chip activo" type="button">Todos</button>
+        <button class="chip" type="button">Almería</button>
+        <button class="chip" type="button">Cádiz</button>
+        <button class="chip" type="button">Granada</button>
+        <button class="chip" type="button">Huelva</button>
+        <button class="chip" type="button">Málaga</button>
+      </div>
+    </section>
+
+    <article class="destacado">
+      <img class="destacado-foto" src="img/angel-nieto.jpg" alt="Circuito de Jerez Ángel Nieto">
+      <div class="destacado-texto">
+        <span class="etiqueta etiqueta-verde">Destacado</span>
+        <h2>Ángel Nieto</h2>
+        <p class="lugar"><svg class="icono" aria-hidden="true"><use href="#i-pin"/></svg> Jerez, Cádiz</p>
+        <ul class="datos datos-grandes"><li>4.423 M</li><li>13 CURVAS</li></ul>
+        <div class="botones">
+          <a class="boton boton-primario" href="#">Ver más detalles</a>
+          <a class="boton boton-secundario" href="#">Visitar web del circuito</a>
+        </div>
+      </div>
+    </article>
+
+    <section class="rejilla-3" aria-label="Lista de circuitos">
+        <article class="tarjeta">
+          <div class="tarjeta-img">
+            <img src="img/almeria.jpg" alt="Circuito de Almería">
+            <span class="etiqueta">ALMERÍA</span>
+          </div>
+          <div class="tarjeta-cuerpo">
+            <h2>Almería</h2>
+            <p class="lugar"><svg class="icono" aria-hidden="true"><use href="#i-pin"/></svg> Tabernas, Almería</p>
+            <ul class="datos"><li>4.200 M</li><li>15 CURVAS</li></ul>
+            <div class="botones">
+              <a class="boton boton-primario" href="#">Ver detalles</a>
+              <a class="boton boton-secundario" href="#">Web del circuito</a>
+            </div>
+          </div>
+        </article>
+        <article class="tarjeta">
+          <div class="tarjeta-img">
+            <img src="img/ascari.jpg" alt="Circuito de Ascari Resort">
+            <span class="etiqueta">MÁLAGA</span>
+          </div>
+          <div class="tarjeta-cuerpo">
+            <h2>Ascari Resort</h2>
+            <p class="lugar"><svg class="icono" aria-hidden="true"><use href="#i-pin"/></svg> Ronda, Málaga</p>
+            <ul class="datos"><li>5.425 M</li><li>26 CURVAS</li></ul>
+            <div class="botones">
+              <a class="boton boton-primario" href="#">Ver detalles</a>
+              <a class="boton boton-secundario" href="#">Web del circuito</a>
+            </div>
+          </div>
+        </article>
+        <article class="tarjeta">
+          <div class="tarjeta-img">
+            <img src="img/guadix.jpg" alt="Circuito de Guadix">
+            <span class="etiqueta">GRANADA</span>
+          </div>
+          <div class="tarjeta-cuerpo">
+            <h2>Guadix</h2>
+            <p class="lugar"><svg class="icono" aria-hidden="true"><use href="#i-pin"/></svg> Gor, Granada</p>
+            <ul class="datos"><li>3,000 KM</li><li>19 CURVAS</li></ul>
+            <div class="botones">
+              <a class="boton boton-primario" href="#">Ver detalles</a>
+              <a class="boton boton-secundario" href="#">Web del circuito</a>
+            </div>
+          </div>
+        </article>
+        <article class="tarjeta">
+          <div class="tarjeta-img">
+            <img src="img/monteblanco.jpg" alt="Circuito de Monteblanco">
+            <span class="etiqueta">HUELVA</span>
+          </div>
+          <div class="tarjeta-cuerpo">
+            <h2>Monteblanco</h2>
+            <p class="lugar"><svg class="icono" aria-hidden="true"><use href="#i-pin"/></svg> La Palma del Condado, Huelva</p>
+            <ul class="datos"><li>4.432 M</li><li>19 CURVAS</li></ul>
+            <div class="botones">
+              <a class="boton boton-primario" href="#">Ver detalles</a>
+              <a class="boton boton-secundario" href="#">Web del circuito</a>
+            </div>
+          </div>
+        </article>
+        <article class="tarjeta">
+          <div class="tarjeta-img">
+            <img src="img/sevilla.jpg" alt="Circuito de Sevilla">
+            <span class="etiqueta">SEVILLA</span>
+          </div>
+          <div class="tarjeta-cuerpo">
+            <h2>Sevilla</h2>
+            <p class="lugar"><svg class="icono" aria-hidden="true"><use href="#i-pin"/></svg> Carmona, Sevilla</p>
+            <ul class="datos"><li>4.185 M</li><li>16 CURVAS</li></ul>
+            <div class="botones">
+              <a class="boton boton-primario" href="#">Ver detalles</a>
+              <a class="boton boton-secundario" href="#">Web del circuito</a>
+            </div>
+          </div>
+        </article>
+        <article class="tarjeta-cta">
+          <h2>¿Qué trazado es más rápido?</h2>
+          <p>Enfrenta dos circuitos cara a cara y prepara tu setup perfecto.</p>
+          <a class="boton boton-blanco" href="comparador.html">Ir al comparador <svg class="icono" aria-hidden="true"><use href="#i-flecha"/></svg></a>
+        </article>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie-contenido">
+      <ul class="redes">
+        <li><a href="#" aria-label="Instagram"><svg class="icono" aria-hidden="true"><use href="#i-instagram"/></svg></a></li>
+        <li><a href="#" aria-label="Facebook"><svg class="icono" aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+        <li><a href="#" aria-label="YouTube"><svg class="icono" aria-hidden="true"><use href="#i-youtube"/></svg></a></li>
+        <li><a href="#" aria-label="LinkedIn"><svg class="icono" aria-hidden="true"><use href="#i-linkedin"/></svg></a></li>
+      </ul>
+      <ul class="enlaces-legales">
+        <li><a href="#">Política de Privacidad</a></li>
+        <li><a href="#">Términos de uso</a></li>
+        <li><a href="#">Condiciones</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
